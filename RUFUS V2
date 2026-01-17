@@ -1,0 +1,29 @@
+/* Error container */
+#error-container {
+  display: none;
+}
+
+/* Form builder  item */
+.slide-no-2 .form-field-wrapper:nth-child(2) .form-builder--item {
+  display: none;
+}
+
+/* Form builder  item */
+.slide-no-3 .form-field-wrapper:nth-child(2) .form-builder--item {
+  display: none;
+}
+
+/* Form builder  item */
+.slide-no-5 .form-field-wrapper:nth-child(2) .form-builder--item {
+  display: none;
+}
+
+/* Form builder  item */
+.slide-no-6 .form-field-wrapper:nth-child(2) .form-builder--item {
+  display: none;
+}
+
+/* Form builder  item */
+.slide-no-7 .form-field-wrapper:nth-child(2) .form-builder--item {
+  display: none;
+}
